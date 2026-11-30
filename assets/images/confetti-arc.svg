@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="63 132 86 72"><defs>
+    <style>
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7 {
+        stroke: #353a50;
+      }
+
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7, .st8, .st9, .st10 {
+        stroke-miterlimit: 10;
+      }
+
+      .st0, .st1, .st2, .st3, .st10 {
+        fill: #f5e929;
+      }
+
+      .st0, .st5, .st8 {
+        stroke-width: .8px;
+      }
+
+      .st1, .st7, .st9, .st10 {
+        stroke-width: 1px;
+      }
+
+      .st2, .st4 {
+        stroke-width: 1px;
+      }
+
+      .st3 {
+        stroke-width: 1.1px;
+      }
+
+      .st4, .st5, .st6, .st7, .st8, .st9 {
+        fill: #71bfd0;
+      }
+
+      .st6 {
+        stroke-width: .8px;
+      }
+
+      .st8, .st9, .st10 {
+        stroke: #0b0e19;
+      }
+
+      .st11 {
+        fill: #fff;
+        stroke: #004098;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs><path class="st4" d="M144.4,199c-42.5,0-77-28.1-77-62.6h9.8c0,29.1,30.1,52.9,67.2,52.9,0,0,0,9.7,0,9.7Z"/></svg>

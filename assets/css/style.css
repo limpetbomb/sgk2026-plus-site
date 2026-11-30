@@ -4893,3 +4893,311 @@ body {
     margin-top: 38px !important;
   }
 }
+
+/* November 2026: paper rally announcement */
+.rally-content{max-width:960px;margin:0 auto;color:#1f3192;line-height:1.9;text-align:left}
+.rally-content *{box-sizing:border-box}
+.rally-intro{text-align:center;padding:30px 12px}
+.rally-kicker{font-family:var(--font-heading-en);font-size:13px;letter-spacing:.16em;font-weight:800;color:#1f3192;margin:0 0 12px}
+.rally-intro h2{font-size:clamp(24px,3.8vw,38px);line-height:1.6;margin:0 0 20px}
+.rally-summary{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:8px 14px;margin:28px auto 0;padding:14px 20px;background:#f5ee6d;border-radius:12px;font-weight:700}
+.rally-summary strong{font-size:44px;line-height:1.4}
+.rally-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;padding:0;margin:28px 0}
+.rally-steps li{padding:22px;background:#f1faff;border:1px solid #b1d9ed;border-radius:12px}
+.rally-step-no{font:800 34px var(--font-heading-en);color:#1188b2}
+.rally-steps h3{font-size:18px;line-height:1.6;margin:14px 0 10px}
+.rally-steps p{font-size:15px;margin:0}
+.rally-exchange{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;padding:26px;background:#1f3192;color:white;border-radius:12px;text-align:center}
+.rally-exchange span{display:block;font-size:14px}.rally-exchange strong{display:block;font-size:clamp(25px,3.6vw,36px);line-height:1.5;margin:8px 0}.rally-exchange p{margin:0;font-size:14px}
+.rally-prizes{margin-top:48px;text-align:center}.rally-prizes h3{font-size:clamp(20px,3vw,26px);margin:0 0 24px}
+.rally-prize-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px;align-items:stretch}
+.rally-prize-grid figure{margin:0;background:#f1faff;border-radius:12px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.rally-prize-grid a{display:flex;align-items:center;justify-content:center;flex:1;min-height:0}
+.rally-prize-grid img{width:100%;height:340px;object-fit:contain;display:block}
+.rally-prize-grid figcaption{font-weight:800;font-size:20px;margin-top:16px}.rally-image-note{font-size:12px;margin-top:12px}
+.rally-notes{background:#fffce5;border-left:4px solid #e3d63b;padding:22px 24px 22px 40px;margin:28px 0;font-size:14px;line-height:1.9}
+.rally-notes li+li{margin-top:8px}
+.rally-pop{display:grid;grid-template-columns:1.3fr 1fr;gap:25px;align-items:center;margin-top:40px;padding:30px;background:#f1faff;border-radius:12px}
+.rally-pop h3{font-size:24px;line-height:1.6;margin:0 0 18px}.rally-pop p{font-size:15px}.rally-pop small{display:block;font-size:12px}.rally-pop .button{margin-top:20px;font-size:14px;white-space:normal}.rally-pop img{width:100%;height:auto}
+#space-report,#rally-logo{scroll-margin-top:100px}
+.rally-content a:focus-visible{outline:3px solid #0b95c5;outline-offset:5px}
+@media(max-width:720px){.rally-content{padding:0 8px}.rally-steps{grid-template-columns:1fr;gap:12px}.rally-steps li{padding:18px 20px}.rally-step-no{font-size:26px}.rally-steps h3{margin:6px 0}.rally-exchange{grid-template-columns:1fr;gap:22px;padding:24px 14px}.rally-exchange>div+div{border-top:1px solid #ffffff50;padding-top:20px}.rally-prize-grid{grid-template-columns:1fr}.rally-prize-grid img{height:auto;max-height:360px}.rally-pop{grid-template-columns:1fr;padding:24px 18px}.rally-pop img{max-width:260px;margin:auto}.rally-notes{padding:20px 18px 20px 32px}.rally-summary{gap:4px 8px;padding:12px;font-size:14px}.rally-intro{padding:16px 0}.rally-intro h2{font-size:25px}}
+
+/* Illustrated rally, compact latest news */
+#plans{padding-top:36px!important}
+#plans .notice-title{margin:0 auto 16px!important}
+#plans .notice-title img{width:340px;max-width:75%}
+.rally-intro{position:relative;isolation:isolate;padding:36px 100px 24px;border:3px solid #1f3192;border-radius:28px 28px 10px 10px;background:#fff;overflow:hidden}
+.rally-confetti{position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(#184a9610 1px,transparent 1px),linear-gradient(90deg,#184a9610 1px,transparent 1px);background-size:28px 28px}
+.rally-confetti i{position:absolute;width:20px;height:65px;background:#f2ec36;transform:rotate(35deg);left:5%;top:12%;border:2px solid #1f3192}
+.rally-confetti i:nth-child(2){width:45px;height:45px;border:9px solid #75bdd0;background:none;border-radius:50%;left:82%;top:10%;transform:rotate(-20deg)}
+.rally-confetti i:nth-child(3){width:24px;height:24px;border-radius:50%;left:45%;top:85%;background:#f2ec36}
+.rally-confetti i:nth-child(4){left:94%;top:60%;height:45px;background:#75bdd0;transform:rotate(-30deg)}
+.rally-confetti i:nth-child(5){left:3%;top:75%;width:44px;height:44px;background:#1f3192;clip-path:polygon(50% 0,60% 35%,100% 20%,70% 50%,100% 80%,60% 65%,50% 100%,40% 65%,0 80%,30% 50%,0 20%,40% 35%)}
+.rally-confetti i:nth-child(6){left:73%;top:3%;height:24px;width:8px;background:#75bdd0}
+.rally-title-small{display:block;font-size:clamp(14px,2vw,19px);margin-bottom:6px;letter-spacing:.08em}
+.rally-title-main{display:block;font-family:var(--font-heading-ja);font-size:clamp(32px,5.2vw,55px);font-weight:900;letter-spacing:-.045em;color:#173f92;text-shadow:3px 3px 0 #f2ec36;line-height:1.3;transform:rotate(-3deg);margin:12px -20px 18px}
+.rally-intro h2{margin-bottom:14px}.rally-intro>p:not(.rally-kicker){font-size:14px;margin:0}.rally-intro .rally-kicker{font-size:11px;margin-bottom:8px}
+.rally-pal{position:absolute;object-fit:contain;width:140px;height:150px;bottom:84px;pointer-events:none;filter:drop-shadow(3px 5px 0 #1f31921a)}
+.rally-pal-left{left:0;transform:rotate(-12deg)}.rally-pal-right{right:0;transform:rotate(9deg)}
+.rally-summary{position:relative;margin-top:24px;padding:8px 10px;gap:4px 10px;border-radius:4px;transform:rotate(-1deg);font-size:14px}.rally-summary strong{font-size:38px}
+.rally-prizes{position:relative;margin:0;padding:28px 20px 20px;background:#17468f;background-image:linear-gradient(#ffffff18 1px,transparent 1px),linear-gradient(90deg,#ffffff18 1px,transparent 1px);background-size:32px 32px;border-radius:0 0 24px 24px;color:#fff}
+.rally-prizes>.rally-kicker{color:#f5ee6d;margin-bottom:6px}.rally-prizes h3{font-size:20px;margin:0 0 18px}.rally-prize-grid{gap:20px}.rally-prize-grid figure{background:#fff;color:#1f3192;border:3px solid #fff;padding:12px;border-radius:12px;box-shadow:5px 5px 0 #f2ec36}.rally-prize-grid figure:first-child{transform:rotate(-2deg)}.rally-prize-grid figure:last-child{transform:rotate(2deg)}.rally-prize-grid img{height:290px}.rally-prize-grid figcaption{margin-top:8px;font-size:19px}.rally-image-note{margin-bottom:0}
+.rally-how-title{font-size:23px;margin:28px 0 12px;text-align:center}.rally-how-title span{font-size:11px;letter-spacing:.12em;display:block}.rally-steps{margin:12px 0 22px}.rally-steps li{border:2px solid #1f3192;box-shadow:4px 4px 0 #f2ec36}.rally-step-no{color:#1f3192}
+.news-strip{max-width:740px!important;padding:24px 30px!important;margin:20px auto!important}.news-strip .section-head.image-head{margin:0 auto 10px!important}.news-strip .section-head img{width:220px!important;max-width:60%!important}.news-strip .news-float{display:none!important}.news-list{gap:0!important}.news-list .news-item{display:grid;grid-template-columns:100px minmax(0,1fr)!important;gap:14px;padding:12px 4px!important;text-align:left;justify-items:start;line-height:1.6}.news-list .news-item time{font-size:12px!important;white-space:nowrap}.news-list .news-item span{font-size:14px!important}.news-list.full{max-width:740px;margin:auto}
+@media(max-width:720px){#plans{padding:24px 10px!important}#plans .notice-title{margin-bottom:12px!important}#plans .notice-title img{width:260px}.rally-content{padding:0}.rally-intro{padding:24px 12px 16px;border-radius:20px 20px 6px 6px}.rally-title-main{font-size:34px;margin:10px 0 14px}.rally-title-small{font-size:13px}.rally-pal{width:88px;height:88px;bottom:66px}.rally-pal-left{left:8px}.rally-pal-right{right:8px}.rally-intro>p:not(.rally-kicker){max-width:160px;margin:auto;font-size:12px;min-height:62px}.rally-summary{font-size:11px;gap:3px;margin-top:14px}.rally-summary strong{font-size:30px}.rally-prizes{padding:22px 14px 16px}.rally-prizes h3{font-size:17px}.rally-prize-grid{grid-template-columns:1fr;gap:20px}.rally-prize-grid img{height:260px}.rally-prize-grid figure:last-child img{height:280px}.rally-confetti i{opacity:.65}.news-strip{width:calc(100% - 24px)!important;padding:16px!important;margin:12px auto!important}.news-strip .section-head img{width:180px!important}.news-list .news-item{grid-template-columns:80px minmax(0,1fr)!important;gap:8px;padding:10px 0!important}.news-list .news-item span{font-size:12px!important}.news-list .news-item time{font-size:11px!important}}
+
+/* Poster edition — supplied titles, patterns and original artwork */
+#plans{padding:26px 18px 38px!important}#plans>.notice-title{margin-bottom:14px!important}#plans>.notice-title img{width:280px}
+.poster-rally{--party-blue:#124594;--party-yellow:#f5e929;position:relative;isolation:isolate;border-radius:24px;background-color:var(--party-blue);background-image:linear-gradient(#ffffff20 1px,transparent 1px),linear-gradient(90deg,#ffffff20 1px,transparent 1px);background-size:32px 32px;padding:26px 34px 40px;overflow:hidden;color:#173b80}
+.poster-rally::before{content:"";position:absolute;inset:120px -15px 0;background:url('../images/party-shapes.svg') top center/100% auto repeat-y;pointer-events:none;z-index:-1}
+.poster-header{color:white;text-align:center;position:relative;margin-bottom:26px}.poster-overline{display:flex;align-items:center;justify-content:space-between;gap:20px}.poster-overline span{font:800 11px var(--font-heading-en);letter-spacing:.16em;border-block:1px solid #ffffff70;padding:8px 0}.poster-overline img{width:100px;height:75px;object-fit:contain}.poster-header h2{margin:-8px -8px -6px!important}.poster-header h2 img{display:block;width:100%;height:auto;max-height:270px;object-fit:contain;filter:drop-shadow(0 7px 0 #082b6860)}.poster-header>p{font-size:14px;font-weight:700;letter-spacing:.09em;margin:0}
+.poster-paper{position:relative;background:white;border-radius:48px 38px 42px 48px;padding:32px 26px 18px;isolation:isolate}
+.poster-paper::before,.poster-paper::after{content:"";position:absolute;top:28px;bottom:28px;width:25px;background:radial-gradient(ellipse at center,#fff 68%,transparent 71%) center top/25px 65px repeat-y;z-index:-1}.poster-paper::before{left:-12px}.poster-paper::after{right:-12px}
+.poster-lead{text-align:center;position:relative;padding:10px 90px 24px}.poster-tag{display:inline-block;font-size:12px;font-weight:800;padding:4px 16px;border:2px solid #173b80;border-radius:30px;transform:rotate(-4deg);background:#fff;margin-bottom:13px;box-shadow:3px 3px 0 #f5e929}.poster-lead p{font-size:14px;font-weight:700;margin:8px 0}.poster-lead p:last-of-type{font-size:12px;font-weight:500}.poster-three{display:flex;align-items:center;justify-content:center;gap:20px}.poster-three strong{font:900 96px/1.1 var(--font-heading-en);background:linear-gradient(transparent 62%,#f5e929 62%,#f5e929 93%,transparent 93%);padding:0 7px}.poster-three strong span{font-size:30px}.poster-three b{font-size:26px;line-height:1.6;text-align:left}.poster-pal{position:absolute;width:120px;height:120px;object-fit:contain;top:82px;filter:drop-shadow(0 7px 0 #143e8b14);animation:party-bob 4s ease-in-out infinite}.poster-pal.left{left:-5px;rotate:-12deg}.poster-pal.right{right:-5px;rotate:10deg;animation-delay:-2s}
+.poster-gifts{position:relative;text-align:center;margin:0 -8px;padding:24px 8px 15px;background-image:linear-gradient(#ffffffc9,#ffffffc9),url('../images/pastel-pattern.svg');background-size:auto,440px auto;border-radius:30px}.poster-gift-heading span,.poster-how>h3>span{font:800 10px var(--font-heading-en);letter-spacing:.18em;color:#257aa3}.poster-gift-heading h3{font-size:20px;margin:6px 0 12px}.poster-gift-display{display:grid;grid-template-columns:1.4fr .85fr;align-items:center;gap:0;position:relative;padding:10px 0 16px}.poster-gift-display::before{content:"";position:absolute;inset:15% 1% 15%;border-radius:50%;background:#f5e929;transform:rotate(-12deg);z-index:0}.poster-gift-display figure{position:relative;margin:0;min-width:0}.poster-gift-display a{display:block;transition:transform .25s}.poster-gift-display a:hover{transform:translateY(-7px) rotate(2deg)}.poster-gift-display img{display:block;width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 10px 9px #173b8020)}.poster-file{rotate:-7deg;z-index:2}.poster-sticker{rotate:8deg;padding:8px 12px 0 0;z-index:1}.poster-gift-display figcaption{display:inline-block;background:#fff;padding:8px 14px;box-shadow:4px 4px 0 #173b80;border:2px solid #173b80;font-size:clamp(15px,2vw,21px);font-weight:900;line-height:1.5;white-space:nowrap;margin-top:10px;rotate:3deg}.poster-gift-display figcaption small{display:block;font:800 9px var(--font-heading-en);letter-spacing:.15em;margin-bottom:4px}.poster-caption{font-size:11px;margin:8px 0 0}
+.poster-how{padding-top:28px}.poster-how>h3{font-size:23px;text-align:center;margin:0 0 16px}.poster-how>h3>span{display:block;margin-bottom:6px}.poster-rally .rally-steps{gap:12px;margin:0 0 26px}.poster-rally .rally-steps li{border:0;border-radius:14px;box-shadow:none;background:#edf7fa;padding:16px}.poster-rally .rally-step-no{display:block;font:900 32px var(--font-heading-en);color:#174594}.poster-rally .rally-steps h3{font-size:15px;margin:8px 0}.poster-rally .rally-steps p{font-size:12px;line-height:1.9}
+.poster-ticket{position:relative;display:grid;grid-template-columns:1.4fr 1fr;background:#f5e929;border-radius:12px;padding:30px 18px 20px;gap:12px;text-align:center;margin-top:24px}.poster-ticket-label{position:absolute;top:-14px;left:20px;padding:3px 14px;background:#173b80;color:white;font-size:13px;font-weight:800;rotate:-4deg}.poster-ticket>div+div{border-left:2px dashed #173b8070}.poster-ticket p{font-size:12px;margin:0}.poster-ticket strong{font:900 28px/1.7 var(--font-heading-ja);display:block;white-space:nowrap}.poster-ticket em{font-size:36px;font-style:normal}.poster-ticket strong span{font-size:16px}.poster-ticket small{font-size:10px;display:block}.poster-rally .rally-notes{margin:16px 0 0;padding:10px 0 8px 18px;border:0;background:none;font-size:11px;line-height:1.8}
+.poster-pop{margin-top:36px}.poster-pop>h3{margin:0 auto 12px;width:85%}.poster-pop>h3 img{width:100%;height:auto;display:block;max-height:210px;object-fit:contain}.poster-pop-inner{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}.poster-pop-art{position:relative}.poster-pop-art::before{content:"";position:absolute;inset:15% 0;border-radius:50%;background:#f5e929;rotate:-15deg}.poster-pop-art img{position:relative;width:100%;height:auto;rotate:-6deg;filter:drop-shadow(0 12px 8px #00194240)}.poster-pop-art>span{position:relative;display:table;margin:-10px auto 0;padding:5px 12px;background:white;border:2px solid #173b80;font-size:13px;font-weight:800;rotate:4deg}.poster-pop-copy{background:#fff;border-radius:24px;padding:22px}.poster-pop-copy h4{font-size:22px;line-height:1.6;margin:0 0 12px}.poster-pop-copy p{font-size:12px;line-height:1.9;margin:10px 0}.poster-pop-copy small{font-size:10px;display:block}.poster-pop-copy .button{font-size:11px;padding:10px 12px;margin-top:15px;min-height:0;white-space:normal}
+@keyframes party-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(prefers-reduced-motion:reduce){.poster-pal{animation:none}.poster-gift-display a{transition:none}}
+@media(max-width:720px){#plans{padding:20px 6px 30px!important}.poster-rally{padding:14px 18px 26px;border-radius:16px;background-size:24px 24px}.poster-overline img{width:65px;height:52px}.poster-overline span{font-size:8px;letter-spacing:.1em}.poster-header{margin-bottom:20px}.poster-header h2{margin:0 -15px 0!important}.poster-header>p{font-size:10px;letter-spacing:0}.poster-paper{padding:20px 12px 14px;border-radius:28px}.poster-paper::before,.poster-paper::after{background-size:25px 46px}.poster-lead{padding:0 0 56px}.poster-tag{font-size:10px;margin-bottom:6px}.poster-lead p{font-size:12px}.poster-lead p:last-of-type{font-size:10px}.poster-three{gap:14px}.poster-three strong{font-size:76px}.poster-three strong span{font-size:25px}.poster-three b{font-size:23px}.poster-pal{width:78px;height:78px;top:auto;bottom:-8px}.poster-pal.left{left:6px}.poster-pal.right{right:6px}.poster-gifts{padding-top:22px;margin:0 -4px}.poster-gift-heading h3{font-size:16px}.poster-gift-display{grid-template-columns:1fr;padding:10px 7px 18px;gap:22px}.poster-gift-display::before{inset:6% 0 6%;border-radius:48%}.poster-file{rotate:-5deg}.poster-sticker{width:68%;justify-self:center;padding:0;rotate:7deg}.poster-gift-display figcaption{font-size:17px;padding:6px 12px}.poster-caption{font-size:9px}.poster-how{padding-top:22px}.poster-how>h3{font-size:19px}.poster-rally .rally-steps{grid-template-columns:1fr;gap:10px}.poster-rally .rally-steps li{padding:12px 14px;display:grid;grid-template-columns:36px 1fr;column-gap:10px;align-items:start}.poster-rally .rally-step-no{grid-row:1/3;font-size:25px}.poster-rally .rally-steps h3{margin:0 0 4px}.poster-rally .rally-steps p{grid-column:2}.poster-ticket{grid-template-columns:1fr;padding:25px 12px 14px;gap:10px}.poster-ticket>div+div{border-left:0;border-top:2px dashed #173b8070;padding-top:8px}.poster-ticket strong{font-size:24px}.poster-ticket em{font-size:32px}.poster-pop{margin-top:22px}.poster-pop>h3{width:100%;margin-bottom:0}.poster-pop-inner{grid-template-columns:1fr;gap:22px}.poster-pop-art{width:86%;margin:auto}.poster-pop-copy{padding:22px}.poster-pop-copy h4{font-size:23px}.poster-pop-copy p{font-size:13px}}
+
+/* Reference silhouette: smooth inward/outward waves; decorations stay off titles. */
+.poster-paper{background:none;border-radius:0;padding:55px 38px 48px;isolation:isolate}
+.poster-paper::before{content:"";position:absolute;inset:0;width:auto;height:auto;background:#fff;-webkit-mask:url('../images/wave-paper.png') center/100% 100% no-repeat;mask:url('../images/wave-paper.png') center/100% 100% no-repeat;z-index:-1}
+.poster-paper::after{display:none}
+.poster-rally::before{inset:0;background-image:url('../images/party-shapes.svg'),url('../images/party-shapes.svg');background-position:left 450px,right 700px;background-size:180px auto,160px auto;background-repeat:repeat-y;opacity:.9}
+.poster-header,.poster-pop>h3{background-color:#124594;background-image:linear-gradient(#ffffff20 1px,transparent 1px),linear-gradient(90deg,#ffffff20 1px,transparent 1px);background-size:32px 32px;position:relative;z-index:1}
+.poster-pop>h3{border-radius:12px}
+@media(max-width:720px){.poster-paper{padding:32px 20px 30px}.poster-rally::before{background-size:85px auto,75px auto;background-position:left 350px,right 500px}.poster-header,.poster-pop>h3{background-size:24px 24px}.poster-lead p:last-of-type{font-size:10px}.poster-three{gap:8px}.poster-three b{font-size:21px}.poster-gift-display figcaption{font-size:15px}.poster-how>h3{font-size:17px}}
+.poster-paper{padding-top:100px;padding-bottom:110px}
+@media(max-width:720px){.poster-paper{padding-top:150px;padding-bottom:165px}}
+
+/* Fixed-size wave edges: never stretch the reference silhouette. */
+.poster-paper{padding:42px 38px;background:none;border-radius:0}
+.poster-paper::before{inset:0;width:auto;height:auto;-webkit-mask:none;mask:none;border-radius:20px;background:
+url('../images/wave-top.svg') left top/80px 26px repeat-x,
+url('../images/wave-bottom.svg') left bottom/80px 26px repeat-x,
+url('../images/wave-left.svg') left top/26px 80px repeat-y,
+url('../images/wave-right.svg') right top/26px 80px repeat-y,
+linear-gradient(#fff,#fff) center/calc(100% - 48px) calc(100% - 48px) no-repeat}
+/* Only the outer poster paints the grid; headings are transparent. */
+.poster-header,.poster-pop>h3{background:none}
+.poster-rally::before{inset:0;background-image:url('../images/party-shapes.svg'),url('../images/party-shapes.svg');background-position:left top,right top;background-size:180px auto,160px auto;background-repeat:repeat-y;clip-path:polygon(0 0,24px 0,24px 100%,0 100%,0 0,100% 0,100% 100%,calc(100% - 24px) 100%,calc(100% - 24px) 0);opacity:.9}
+@media(max-width:720px){.poster-paper{padding:34px 22px}.poster-rally::before{background-size:85px auto,75px auto;clip-path:polygon(0 0,14px 0,14px 100%,0 100%,0 0,100% 0,100% 100%,calc(100% - 14px) 100%,calc(100% - 14px) 0)}}
+.poster-rally::before{clip-path:none;-webkit-mask:linear-gradient(to right,#000 24px,transparent 24px,transparent calc(100% - 24px),#000 calc(100% - 24px));mask:linear-gradient(to right,#000 24px,transparent 24px,transparent calc(100% - 24px),#000 calc(100% - 24px))}
+@media(max-width:720px){.poster-rally::before{-webkit-mask:linear-gradient(to right,#000 14px,transparent 14px,transparent calc(100% - 14px),#000 calc(100% - 14px));mask:linear-gradient(to right,#000 14px,transparent 14px,transparent calc(100% - 14px),#000 calc(100% - 14px))}}
+/* Let the artwork stand on its own without yellow backplates. */
+.poster-gift-display::before,.poster-pop-art::before{display:none}
+.poster-gifts{margin-inline:0;background:none}
+.poster-paper::before{border-radius:28px}
+.poster-gifts{background-image:linear-gradient(#ffffffc9,#ffffffc9),url('../images/pastel-pattern.svg');background-size:auto,440px auto}
+@media(max-width:720px){.poster-paper{padding-inline:28px}}
+/* A few individually placed motifs, with generous irregular spacing. */
+.poster-rally::before{display:none}
+.paper-confetti{position:absolute;inset:0;pointer-events:none;z-index:2}
+.paper-confetti img{position:absolute;top:var(--y);width:var(--size);height:auto;max-width:none;transform:rotate(var(--turn));opacity:.85}
+.paper-confetti .at-left{left:-19px}.paper-confetti .at-right{right:-18px}
+@media(max-width:720px){.paper-confetti img{width:calc(var(--size)*.8)}.paper-confetti .at-left{left:-12px}.paper-confetti .at-right{right:-12px}}
+/* Tighten the gap below the supplied title artwork. */
+.poster-header{margin-bottom:0}
+.poster-header h2{margin-bottom:-38px!important}
+@media(max-width:720px){.poster-header{margin-bottom:0}.poster-header h2{margin-bottom:-18px!important}}
+/* More confetti, alternating scale and distance from the paper edge. */
+.paper-confetti .at-left{left:calc(-1 * var(--offset,19px))}
+.paper-confetti .at-right{right:calc(-1 * var(--offset,18px))}
+@media(max-width:720px){.paper-confetti .at-left{left:calc(-.65 * var(--offset,19px))}.paper-confetti .at-right{right:calc(-.65 * var(--offset,18px))}}
+/* Give the transparent table POP its own white wave-edged backing. */
+.poster-pop-art{isolation:isolate;padding:24px 18px 30px}
+.poster-pop-art::before{display:block;content:"";position:absolute;inset:0;rotate:0;transform:none;border-radius:24px;z-index:-1;background:
+url('../images/wave-top.svg') left top/80px 26px repeat-x,
+url('../images/wave-bottom.svg') left bottom/80px 26px repeat-x,
+url('../images/wave-left.svg') left top/26px 80px repeat-y,
+url('../images/wave-right.svg') right top/26px 80px repeat-y,
+linear-gradient(#fff,#fff) center/calc(100% - 48px) calc(100% - 48px) no-repeat}
+.poster-pop-art img{rotate:-3deg;filter:drop-shadow(0 7px 6px #173b8025)}
+.poster-pop-art>span{margin:4px auto 0;font-size:12px}
+@media(max-width:720px){.poster-pop-art{width:100%;padding:26px 20px 30px}}
+/* Single continuous contour: complete waves and tangent rounded corners. */
+.poster-paper::before,.poster-pop-art::before{border-radius:0;background:var(--wave-outline,linear-gradient(white,white)) center/100% 100% no-repeat;-webkit-mask:none;mask:none}
+/* Clear two-line rally condition and English-first section headings. */
+.poster-lead{padding-inline:68px}
+.poster-lead .poster-paper-condition{font-size:clamp(19px,2.6vw,25px);font-weight:900;line-height:1.5;margin:16px -20px 12px}
+.poster-three{gap:8px;white-space:nowrap;flex-wrap:nowrap}
+.poster-three strong{font-size:60px;line-height:1.2;padding-inline:3px}
+.poster-three strong span{font-size:28px}
+.poster-three b{font-size:25px;line-height:1.4;white-space:nowrap}
+.poster-gift-heading>span,.poster-how>h3>span{display:block;font-family:var(--font-heading-en);font-size:clamp(26px,3.4vw,34px);font-weight:900;letter-spacing:.07em;line-height:1.3;color:#173b80;margin-bottom:8px}
+.poster-gift-heading h3,.poster-how>h3{font-size:14px;font-weight:600;line-height:1.7}
+.poster-gift-heading h3{margin:0 0 16px}
+@media(max-width:720px){.poster-lead{padding-inline:0}.poster-lead .poster-paper-condition{font-size:clamp(15px,4.4vw,19px);margin:14px -6px 10px;white-space:nowrap}.poster-three{gap:3px}.poster-three strong{font-size:38px}.poster-three strong span{font-size:20px}.poster-three b{font-size:clamp(14px,4.1vw,18px)}.poster-gift-heading>span,.poster-how>h3>span{font-size:26px;margin-bottom:6px}.poster-gift-heading h3,.poster-how>h3{font-size:12px}}
+/* One shared wave panel for the POP illustration and its explanation. */
+.poster-pop-inner{position:relative;isolation:isolate;padding:36px 28px;gap:24px;align-items:center}
+.poster-pop-inner::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--wave-outline,linear-gradient(white,white)) center/100% 100% no-repeat;pointer-events:none}
+.poster-pop-art{padding:0;transform:none;rotate:0;background:none}
+.poster-pop-art::before{display:none!important}
+.poster-pop-copy{background:none;border-radius:0;padding:6px 0}
+@media(max-width:720px){.poster-pop-inner{padding:30px 26px;gap:22px}.poster-pop-art{width:100%;padding:0}.poster-pop-copy{padding:0}}
+/* Supplied bilingual section title artwork. */
+.poster-section-title{display:block;width:min(100%,440px);height:auto;margin:0 auto}
+.poster-gift-heading h3,.poster-how>h3{margin:0 0 24px;padding:0 12px}
+@media(max-width:720px){.poster-section-title{width:100%;max-width:300px}.poster-gift-heading h3,.poster-how>h3{padding:0;margin-bottom:20px}}
+.poster-lead .poster-condition-art{margin:18px -16px 16px;max-width:none;min-height:0}
+.poster-condition-art img{display:block;width:100%;height:auto}
+@media(max-width:720px){.poster-lead .poster-condition-art{margin:16px -6px 12px;max-width:none;min-height:0}.poster-lead{padding-bottom:76px}.poster-pal{bottom:0}}
+/* Supplied prize labels replace the framed text captions. */
+.poster-gift-display figcaption{display:block;background:none;border:0;box-shadow:none;padding:0;margin:12px auto 0;rotate:0;white-space:normal;width:100%;max-width:360px}
+.poster-gift-display figcaption img{width:100%;height:auto;filter:none;object-fit:contain}
+@media(max-width:720px){.poster-gift-display figcaption{max-width:280px;margin-top:10px}}
+/* A dedicated mascot row keeps all participation text unobstructed. */
+.poster-lead{padding:0 12px 24px}
+.poster-welcome{display:flex;align-items:center;justify-content:center;gap:28px;margin:0 auto 16px}
+.poster-welcome .poster-pal{position:static;inset:auto;width:82px;height:82px;flex:0 0 82px;object-fit:contain;rotate:0}
+.poster-welcome .poster-tag{margin:0;flex:0 1 auto}
+.poster-lead .poster-condition-art{margin:12px 0 18px}
+@media(max-width:720px){.poster-lead{padding:0 0 20px}.poster-welcome{gap:8px;margin-bottom:12px}.poster-welcome .poster-pal{width:52px;height:58px;flex-basis:52px}.poster-welcome .poster-tag{font-size:10px;padding:4px 8px;white-space:nowrap}.poster-lead .poster-condition-art{margin:10px 0 12px}}
+/* Smaller prize labels with clear separation between columns. */
+.poster-gift-display{column-gap:28px}
+.poster-gift-display figcaption{width:78%;max-width:270px;margin:16px auto 0}
+.poster-sticker figcaption{width:86%;max-width:230px}
+@media(max-width:720px){.poster-gift-display{row-gap:30px}.poster-gift-display figcaption{width:82%;max-width:230px}.poster-sticker figcaption{width:100%;max-width:210px}}
+/* Bring the POP title closer to its panel and use a factual heading. */
+.poster-pop>h3{margin-bottom:-30px}
+.poster-pop-copy .pop-guide-title{font-family:var(--font-heading-en);font-size:clamp(25px,3vw,32px);font-weight:900;font-style:italic;line-height:1.3;letter-spacing:.035em;margin-bottom:20px}
+.poster-pop-copy .pop-guide-title small{display:block;font-family:var(--font-body);font-size:12px;font-style:normal;font-weight:600;letter-spacing:.04em;margin-top:8px}
+@media(max-width:720px){.poster-pop>h3{margin-bottom:-18px}.poster-pop-copy .pop-guide-title{font-size:27px}}
+/* Use the same artwork scale so the English lettering matches. */
+.poster-gift-heading .poster-section-title{width:min(100%,440px);max-width:none;height:auto}
+.poster-how .poster-section-title{width:min(88.4%,389px);max-width:none;height:auto}
+@media(max-width:720px){.poster-gift-heading .poster-section-title{width:min(100%,300px)}.poster-how .poster-section-title{width:min(88.4%,265px)}}
+.poster-pop-copy .pop-guide-title{margin:0 0 20px}
+.pop-guide-title img{display:block;width:220px;max-width:85%;height:auto}
+@media(max-width:720px){.pop-guide-title img{width:200px;max-width:85%}}
+/* Both source English headings measure 99px high. Scale against the same
+   paper container rather than differently padded heading wrappers. */
+.poster-paper{container-type:inline-size}
+.poster-gift-heading .poster-section-title{width:min(440px,90cqw);max-width:none}
+.poster-how .poster-section-title{width:min(388.957px,79.559cqw);max-width:none}
+/* Bring each prize-name graphic closer to the actual prize image. */
+.poster-gift-display figcaption{margin-top:-8px}
+@media(max-width:720px){.poster-gift-heading .poster-section-title{width:min(300px,94cqw)}.poster-how .poster-section-title{width:min(265.198px,83.095cqw)}.poster-gift-display figcaption{margin-top:-6px}}
+/* A small speech balloon, held with a translucent tape accent. */
+.poster-pop-art>span{position:relative;display:table;margin:12px auto 4px;padding:10px 20px;background:#f0fbff;color:#174594;border:2px solid #71bfd0;border-radius:22px;font-size:13px;font-weight:800;line-height:1.5;rotate:-3deg;box-shadow:0 3px 0 #1745940d;isolation:isolate}
+.poster-pop-art>span::before{content:"";position:absolute;top:-8px;left:29px;width:12px;height:12px;background:#f0fbff;border-left:2px solid #71bfd0;border-top:2px solid #71bfd0;transform:rotate(45deg);border-top-left-radius:3px}
+.poster-pop-art>span::after{content:"";position:absolute;right:-9px;bottom:-5px;width:40px;height:14px;background:repeating-linear-gradient(110deg,#f5e929a6 0 6px,#fff397b8 6px 10px);rotate:-24deg;clip-path:polygon(3% 0,97% 0,100% 15%,96% 30%,100% 45%,96% 60%,100% 75%,97% 100%,3% 100%,0 80%,4% 65%,0 50%,4% 35%,0 15%);pointer-events:none}
+@media(max-width:720px){.poster-pop-art>span{font-size:12px;padding:9px 18px;margin-top:10px}}
+.poster-pop-art>.pop-marker-art{display:block;width:220px;max-width:85%;margin:8px auto 0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;rotate:0}
+.poster-pop-art>.pop-marker-art::before,.poster-pop-art>.pop-marker-art::after{display:none}
+.poster-pop-art>.pop-marker-art img{display:block;width:100%;height:auto;rotate:0;filter:none}
+@media(max-width:720px){.poster-pop-art>.pop-marker-art{width:200px;margin-top:8px;padding:0}}
+/* Give HOW TO JOIN more breathing room below the prize labels. */
+.poster-how{padding-top:52px}
+@media(max-width:720px){.poster-how{padding-top:40px}}
+/* Keep the tape label subordinate to the POP itself. */
+.poster-pop-art>.pop-marker-art{width:150px;max-width:60%;margin-top:4px}
+@media(max-width:720px){.poster-pop-art>.pop-marker-art{width:140px;max-width:60%;margin-top:4px}}
+.poster-pop-art>.pop-marker-art{margin-top:-12px}
+@media(max-width:720px){.poster-pop-art>.pop-marker-art{margin-top:-10px}}
+/* Nudge the tape closer to the lower-left of the POP. */
+.poster-pop-art>.pop-marker-art{margin-top:-24px;transform:translateX(-18px)}
+@media(max-width:720px){.poster-pop-art>.pop-marker-art{margin-top:-20px;transform:translateX(-14px)}}
+/* Quiet dividers above the gifts and participation sections. */
+.poster-gift-heading::before,.poster-how::before{content:"";display:block;width:120px;max-width:35%;height:1px;margin:0 auto 24px;background:rgba(23,59,128,.22)}
+@media(max-width:720px){.poster-gift-heading::before,.poster-how::before{width:96px;margin-bottom:20px}}
+.poster-gift-heading::before,.poster-how::before{height:0;background:none;border-top:2px dotted rgba(23,59,128,.25)}
+.poster-pop-art>.pop-marker-art{margin-top:-36px;transform:translateX(-30px)}
+@media(max-width:720px){.poster-pop-art>.pop-marker-art{margin-top:-30px;transform:translateX(-24px)}}
+/* Compact news list with a single divider instead of nested boxes. */
+.news-strip{max-width:680px!important;padding:22px 28px!important;border:0!important;border-radius:16px!important;box-shadow:0 5px 0 rgba(31,49,146,.07)!important;background:#fff!important}
+.news-strip .section-head.image-head{margin:0 auto 12px!important}
+.news-strip .news-list{padding:0!important;gap:0!important}
+.news-list .news-item{position:relative;grid-template-columns:94px minmax(0,1fr) 16px!important;align-items:center;gap:14px!important;padding:15px 2px!important;border:0!important;border-radius:0!important;background:none!important;box-shadow:none!important;transform:none!important;text-decoration:none}
+.news-list .news-item+.news-item{border-top:1px solid rgba(31,49,146,.15)!important}
+.news-list .news-item::before{display:none!important}
+.news-list .news-item::after{content:'↗';position:static!important;display:block;color:#7395b1;font-size:15px;line-height:1;background:none!important;border:0!important;width:auto!important;height:auto!important;transform:none!important}
+.news-list .news-item time{color:#64849e!important;font-size:11px!important;letter-spacing:.03em}
+.news-list .news-item span{font-size:13px!important;line-height:1.7;color:#1f3192}
+.news-list .news-item:hover span{text-decoration:underline;text-underline-offset:4px}
+.news-list .news-item:focus-visible{outline:2px solid #71bfd0;outline-offset:4px}
+@media(max-width:720px){.news-strip{padding:18px 20px!important}.news-list .news-item{grid-template-columns:78px minmax(0,1fr) 12px!important;gap:9px!important;padding:13px 0!important}.news-list .news-item time{font-size:10px!important}.news-list .news-item span{font-size:12px!important}}
+/* Restore the day-plan heading to the shared section-heading scale. */
+#plans>.notice-title img{width:min(520px,92%);max-width:min(560px,88%)}
+#plans>.notice-title{margin-bottom:24px!important}
+.plans-shortcut{display:flex;justify-content:center;margin:0 auto 30px;padding:0 24px}
+.plans-shortcut>a{display:flex;align-items:center;justify-content:space-between;gap:28px;width:min(420px,100%);padding:17px 26px;border:2px solid #1f3192;border-radius:50px;background:#f5ee6d;color:#1f3192;text-decoration:none;box-shadow:4px 5px 0 #1f319220;transition:transform .2s,box-shadow .2s}
+.plans-shortcut strong{display:block;font-size:19px;font-weight:800;line-height:1.5}.plans-shortcut small{display:block;font-size:11px;margin-top:3px}.plans-shortcut-arrow{font-size:25px}
+.plans-shortcut>a:hover{transform:translateY(-2px);box-shadow:4px 7px 0 #1f319220}.plans-shortcut>a:focus-visible{outline:3px solid #1f3192;outline-offset:5px}
+@media(max-width:720px){.plans-shortcut{margin-bottom:24px;padding:0 20px}.plans-shortcut>a{padding:14px 22px;gap:14px}.plans-shortcut strong{font-size:17px}.plans-shortcut small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.plans-shortcut>a{transition:none}}
+/* Illustrated shortcut banner using the supplied headline artwork. */
+.plans-banner{padding:0 24px;margin:0 auto 32px}
+.plans-banner>a{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:center;gap:12px;width:min(620px,100%);padding:28px 48px 22px;border:2px solid #1f3192;border-radius:20px;background-color:#174594;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:24px 24px;box-shadow:5px 6px 0 #1f319222;overflow:hidden}
+.plans-banner-title{display:block;width:100%;height:auto;position:relative;z-index:1}
+.plans-banner-caption{display:flex;align-items:center;justify-content:center;gap:16px;color:white;font-size:12px;font-weight:700;line-height:1.6}
+.plans-banner-caption>span{display:grid;place-items:center;width:26px;height:26px;border:1px solid #ffffff90;border-radius:50%;font-size:18px}
+.plans-banner-decor{position:absolute;inset:0;pointer-events:none;z-index:0}
+.plans-banner-decor img{position:absolute;height:auto;opacity:.9}
+.plans-banner-decor img:nth-child(1){width:27px;left:9px;top:15px;rotate:-20deg}
+.plans-banner-decor img:nth-child(2){width:24px;right:12px;top:18px;rotate:12deg}
+.plans-banner-decor img:nth-child(3){width:34px;right:12px;bottom:15px;rotate:-35deg}
+.plans-banner-decor img:nth-child(4){width:9px;left:26px;top:52%}
+.plans-banner-decor img:nth-child(5){width:22px;left:12px;bottom:14px;rotate:20deg}
+.plans-banner-decor img:nth-child(6){width:10px;right:24px;top:52%}
+.plans-banner>a:hover{transform:translateY(-3px);box-shadow:5px 9px 0 #1f319222}
+@media(max-width:720px){.plans-banner{padding:0 20px;margin-bottom:24px}.plans-banner>a{padding:22px 27px 16px;gap:10px;border-radius:16px}.plans-banner-caption{font-size:10px;gap:10px}.plans-banner-caption>span{width:22px;height:22px;font-size:15px}.plans-banner-decor img:nth-child(1){width:19px;left:4px;top:8px}.plans-banner-decor img:nth-child(2){width:17px;right:5px;top:9px}.plans-banner-decor img:nth-child(3){width:21px;right:5px;bottom:9px}.plans-banner-decor img:nth-child(5){width:16px;left:5px;bottom:9px}.plans-banner-decor img:nth-child(4){left:10px;width:6px}.plans-banner-decor img:nth-child(6){right:9px;width:7px}}
+/* Transparent shortcut: artwork and confetti sit directly on the page. */
+.plans-banner>a{background:none;border:0;box-shadow:none;border-radius:0}
+.plans-banner>a:hover{box-shadow:none}
+.plans-banner-caption{color:#1f3192}
+.plans-banner-caption>span{border-color:rgba(31,49,146,.45)}
+/* Match shortcut and NEWS outer widths; give NEWS a clearer heading. */
+.plans-banner{box-sizing:border-box;width:100%;max-width:680px;padding:0;margin:0 auto 28px}
+.plans-banner>a{box-sizing:border-box;width:100%;max-width:none;padding:24px 38px 18px}
+.news-strip .section-head img{width:300px!important;max-width:80%!important}
+.news-strip .section-head.image-head{margin-bottom:18px!important}
+.plans-banner-caption{gap:0}
+@media(max-width:720px){.plans-banner{width:calc(100% - 24px);padding:0;margin-bottom:24px}.plans-banner>a{padding:20px 27px 14px}.news-strip .section-head img{width:240px!important;max-width:85%!important}}
+/* Size the actual headline artwork to the NEWS card, not its padded link. */
+.plans-banner{max-width:720px;width:100%}
+.plans-banner>a{padding:16px 0 12px;gap:8px;overflow:visible}
+.plans-banner-title{width:100%;max-width:none}
+.plans-banner-decor img:nth-child(1){left:0;top:4px;width:24px}
+.plans-banner-decor img:nth-child(2){right:0;top:8px;width:22px}
+.plans-banner-decor img:nth-child(3){right:16px;bottom:40px;width:28px}
+.plans-banner-decor img:nth-child(4){left:12px;top:62%;width:8px}
+.plans-banner-decor img:nth-child(5){left:32px;bottom:38px;width:20px}
+.plans-banner-decor img:nth-child(6){right:4px;top:60%;width:9px}
+@media(max-width:720px){.plans-banner{width:calc(100% - 24px);max-width:720px}.plans-banner>a{padding:12px 0 8px;gap:5px}.plans-banner-decor img:nth-child(1){left:0;top:0;width:16px}.plans-banner-decor img:nth-child(2){right:0;top:0;width:15px}.plans-banner-decor img:nth-child(3){right:8px;bottom:31px;width:19px}.plans-banner-decor img:nth-child(4){left:5px;top:56%;width:6px}.plans-banner-decor img:nth-child(5){left:15px;bottom:30px;width:14px}.plans-banner-decor img:nth-child(6){right:1px;top:52%;width:6px}}
+/* The arrow responds when the whole banner is hovered or keyboard-focused. */
+.plans-banner-caption>span{transition:background-color .2s,border-color .2s,color .2s,transform .2s;}
+.plans-banner>a:hover .plans-banner-caption>span,
+.plans-banner>a:focus-visible .plans-banner-caption>span{background:#f5e929;border-color:#1f3192;color:#1f3192;transform:translateY(4px) scale(1.12)}
+.plans-banner>a:active .plans-banner-caption>span{background:#1f3192;color:#fff;transform:translateY(5px)}
+@media(prefers-reduced-motion:reduce){.plans-banner-caption>span{transition:none}.plans-banner>a:hover .plans-banner-caption>span,.plans-banner>a:focus-visible .plans-banner-caption>span,.plans-banner>a:active .plans-banner-caption>span{transform:none}}
+
+/* Soft white stationery motifs behind the event introduction. */
+.quick-info{position:relative;isolation:isolate}
+.quick-info::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url('../images/pastel-pattern.svg') center center/540px auto repeat;filter:brightness(0) invert(1);opacity:.27;mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 86%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 12%,#000 86%,transparent)}
+/* Give each mascot its own space beside the closed registration banner. */
+.hero .cta-row{flex-wrap:nowrap;align-items:center;gap:18px}
+.hero .cta-mascot{position:relative;inset:auto;width:82px;flex:0 0 82px;animation:none;transform:none}
+.hero .cta-mascot-left{transform:rotate(-8deg)}
+.hero .cta-mascot-right{transform:rotate(7deg)}
+.hero .cta-row .button{flex-shrink:0}
+@media(max-width:720px){
+.quick-info::after{background-size:360px auto;opacity:.23}
+.hero .cta-row{display:grid;grid-template-columns:1fr 1fr;gap:12px 0}
+.hero .cta-mascot{width:58px;grid-row:1;align-self:end}
+.hero .cta-mascot-left{grid-column:1;justify-self:start;margin-left:16px}
+.hero .cta-mascot-right{grid-column:2;justify-self:end;margin-right:16px}
+.hero .cta-row .button{grid-column:1/-1;grid-row:2;justify-self:center;max-width:100%;box-sizing:border-box}
+}
+
+/* Fade the pattern at all four edges instead of clipping motifs abruptly. */
+.quick-info::after{
+-webkit-mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 86%,transparent);
+mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 86%,transparent);
+-webkit-mask-composite:source-in;
+mask-composite:intersect;
+}

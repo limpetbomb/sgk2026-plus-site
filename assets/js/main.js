@@ -48,36 +48,14 @@ const updateParallax = () => {
 window.addEventListener("scroll", updateParallax, { passive: true });
 updateParallax();
 
-const registrationOpensAt = Date.parse("2026-08-03T00:00:00+09:00");
-const registrationFormUrl = "https://forms.gle/7Qdoqvvj4VWihCtK6";
-
-const openRegistration = () => {
-  document.querySelectorAll("[data-registration-cta]").forEach((link) => {
-    link.textContent = "参加する！";
-    link.setAttribute("href", registrationFormUrl);
-    link.setAttribute("target", "_blank");
-    link.setAttribute("rel", "noopener");
-    link.removeAttribute("aria-disabled");
-    link.removeAttribute("tabindex");
-    link.classList.remove("is-disabled");
-  });
-
-  document.querySelectorAll("[data-registration-news]").forEach((newsItem) => {
-    newsItem.querySelector("time").textContent = "2026.8.3";
-    newsItem.querySelector("span").textContent = "参加受付を開始しました";
-    newsItem.setAttribute("href", registrationFormUrl);
-    newsItem.setAttribute("target", "_blank");
-    newsItem.setAttribute("rel", "noopener");
-  });
-};
-
-const millisecondsUntilRegistration = registrationOpensAt - Date.now();
-
-if (millisecondsUntilRegistration <= 0) {
-  openRegistration();
-} else {
-  window.setTimeout(openRegistration, millisecondsUntilRegistration);
-}
+// Registration closed on 2026-11-08. Space reports use their separate link.
+document.querySelectorAll('[data-registration-cta]').forEach((link) => {
+  link.textContent = '参加申し込みは終了しました';
+  link.removeAttribute('href');
+  link.setAttribute('aria-disabled', 'true');
+  link.setAttribute('tabindex', '-1');
+  link.classList.add('is-disabled');
+});
 
 const contactForm = document.querySelector(".contact-form");
 
@@ -120,4 +98,40 @@ if (contactForm) {
       submitButton.innerHTML = defaultButtonLabel;
     }
   });
+}
+
+// Draw one continuous outline, fitting complete waves between rounded corners.
+const wavePanels = document.querySelectorAll('.poster-paper, .poster-pop-inner');
+const drawWavePanel = (panel) => {
+  const { width: w, height: h } = panel.getBoundingClientRect();
+  if (!w || !h) return;
+  const inset = 3, corner = 28, depth = 12;
+  let d = `M ${corner} ${inset}`;
+  const edge = (length, point) => {
+    const count = Math.max(1, Math.round(length / 80));
+    const step = length / count;
+    const p = (s, v) => point(s, v).join(' ');
+    for (let i = 0; i < count; i++) {
+      const s = i * step;
+      d += ` C ${p(s + step * .25, 0)} ${p(s + step * .25, depth)} ${p(s + step * .5, depth)}`;
+      d += ` C ${p(s + step * .75, depth)} ${p(s + step * .75, 0)} ${p(s + step, 0)}`;
+    }
+  };
+  edge(w - 2 * corner, (s,v) => [corner+s,inset+v]);
+  d += ` Q ${w-inset} ${inset} ${w-inset} ${corner}`;
+  edge(h - 2 * corner, (s,v) => [w-inset-v,corner+s]);
+  d += ` Q ${w-inset} ${h-inset} ${w-corner} ${h-inset}`;
+  edge(w - 2 * corner, (s,v) => [w-corner-s,h-inset-v]);
+  d += ` Q ${inset} ${h-inset} ${inset} ${h-corner}`;
+  edge(h - 2 * corner, (s,v) => [inset+v,h-corner-s]);
+  d += ` Q ${inset} ${inset} ${corner} ${inset} Z`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><path fill="white" d="${d}"/></svg>`;
+  panel.style.setProperty('--wave-outline', `url("data:image/svg+xml,${encodeURIComponent(svg)}")`);
+};
+if ('ResizeObserver' in window) {
+  const waveObserver = new ResizeObserver(entries => entries.forEach(entry => drawWavePanel(entry.target)));
+  wavePanels.forEach(panel => {drawWavePanel(panel);waveObserver.observe(panel);});
+} else {
+  wavePanels.forEach(drawWavePanel);
+  window.addEventListener('resize', () => wavePanels.forEach(drawWavePanel));
 }
