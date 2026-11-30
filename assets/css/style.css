@@ -5201,3 +5201,6 @@ mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),l
 -webkit-mask-composite:source-in;
 mask-composite:intersect;
 }
+
+/* Center the circle guide heading on mobile. */
+@media(max-width:720px){.poster-pop-copy .pop-guide-title{text-align:center}.pop-guide-title img{margin-inline:auto}}
